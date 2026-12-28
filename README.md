@@ -11,9 +11,7 @@ Công cụ cài [ZVE10-Plugin](https://github.com/nolan2628/ZVE10-Plugin) trên 
 ## Cách dùng
 Cắm cáp USB vào ZV-E10, trên máy ảnh bật chế độ **Mass Storage**, nếu đã được bật rồi, ZV-E10 sẽ tự động hiển thị mỗi khi cắm cáp USB.
 
-Sau đó, bấm đúp `ZVE10-Plugin-Installer.bat`, chọn **Yes** khi hỏi quyền admin, rồi chọn trong menu.
-
-Mục 2 chỉ khôi phục **driver trên máy tính**, không gỡ plugin trên máy ảnh. Cách gỡ plugin xem hướng dẫn trên repo [ZVE10-Plugin](https://github.com/nolan2628/ZVE10-Plugin).
+Sau đó, bấm đúp `ZVE10-Plugin-Installer.bat`, chọn **Yes** khi hỏi quyền admin, rồi chọn theo các mục trong menu. Mục 2 chỉ khôi phục **driver trên máy tính**, không gỡ plugin trên máy ảnh. Cách gỡ plugin xem hướng dẫn trên repo [ZVE10-Plugin](https://github.com/nolan2628/ZVE10-Plugin).
 
 Log nằm trong thư mục `ZVE10-Plugin-Installer\logs`. Log có thể chứa tên người dùng Windows, hãy xem lại trước khi gửi.
 
