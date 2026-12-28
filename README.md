@@ -17,7 +17,7 @@ Log nằm trong thư mục `ZVE10-Plugin-Installer\logs`. Log có thể chứa t
 
 ## Cảnh báo
 
-Quét trên virustotal.com, trong 70 engine, duy nhất Microsoft phát cảnh báo `Microsoft Trojan:Win32/Wacatac.B!ml`, có đuôi !ml, tức là do mô hình máy học đoán theo đặc điểm. Kiểu này hay báo nhầm với các exe mới, chưa ký số. Engine báo là của Microsoft nên ZVE10-Plugin Installer có thể bị Defender chặn. Trong tình huống ấy, tạm thời tắt Windows Defender. Nếu chưa yên tâm, có thể lựa chọn cài trong môi trường máy ảo (VMWare, Virtualbox).
+Quét trên virustotal.com, trong 70 engine, duy nhất Microsoft phát cảnh báo `Microsoft Trojan:Win32/Wacatac.B!ml`, có đuôi !ml, tức là do mô hình máy học đoán theo đặc điểm. Kiểu này hay báo nhầm với các exe mới, chưa ký số. Engine báo là của Microsoft nên có thể bị Defender chặn. Trong tình huống ấy, tạm thời tắt Windows Defender đi, nếu chưa yên tâm, có thể cài trong máy ảo (VMWare, Virtualbox).
 
 ## Ghi công
 - [ZVE10-Plugin](https://github.com/nolan2628/ZVE10-Plugin) của nolan2628
