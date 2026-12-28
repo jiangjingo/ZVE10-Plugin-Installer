@@ -1,0 +1,33 @@
+name: Release Checksum - ZVE10 Plugin Installer
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  checksum:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download installer asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          mkdir -p assets
+          gh release download "$RELEASE_TAG" -p "ZVE10-Plugin-Installer.exe" -D assets
+
+      - name: Generate SHA-256 checksum file
+        run: |
+          cd assets
+          sha256sum ZVE10-Plugin-Installer.exe > ZVE10-Plugin-Installer.exe.sha256
+          cat ZVE10-Plugin-Installer.exe.sha256
+
+      - name: Upload checksum asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE_TAG: ${{ github.event.release.tag_name }}
+        run: |
+          gh release upload "$RELEASE_TAG" assets/ZVE10-Plugin-Installer.exe.sha256 --clobber
