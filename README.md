@@ -1,4 +1,4 @@
-# ZVE10-Plugin Installer (bản thử nghiệm)
+# ZVE10-Plugin Installer
 
 Công cụ cài [ZVE10-Plugin](https://github.com/nolan2628/ZVE10-Plugin) trên Windows.
 
